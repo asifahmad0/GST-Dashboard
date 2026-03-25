@@ -11,7 +11,7 @@ import {
 } from "chart.js";
 import { ArcElement } from "chart.js";
 ChartJS.register(ArcElement, Tooltip, Legend);
-ChartJS.register(BarElement, CategoryScale, LinearScale);
+
 
 
 
